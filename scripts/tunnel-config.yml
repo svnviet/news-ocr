@@ -1,0 +1,6 @@
+tunnel: 60184dab-eb79-4319-946a-dc7a0e87ba1b
+credentials-file: C:\Users\admin\.cloudflared\60184dab-eb79-4319-946a-dc7a0e87ba1b.json
+ingress:
+  - hostname: ocr.vimob.sbs
+    service: http://127.0.0.1:8765
+  - service: http_status:404

@@ -1,0 +1,11 @@
+fastapi>=0.110,<1
+uvicorn[standard]>=0.29,<1
+python-multipart>=0.0.9
+pydantic>=2,<3
+pytesseract>=0.3.10
+Pillow>=10
+httpx>=0.27
+pytest>=8
+ruff>=0.5
+# Exact pin: the SDK reports to a shared platform, so a drifting version changes what every service sends.
+svn-obskit==0.4.0
